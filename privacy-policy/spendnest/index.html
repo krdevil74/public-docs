@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SpendNest Privacy Policy</title>
+<meta name="description" content="How the SpendNest expense tracker handles SMS, account data and payments.">
+<style>
+:root{--bg:#F6F5F1;--fg:#1A2B48;--muted:#5B6270;--line:#E3E0D8;--accent:#1E3A6B;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#11161F;--fg:#E8ECF3;--muted:#A3ACBB;--line:#2A3342;--accent:#9DB7E0;--card:#1A212D;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+header svg{width:48px;height:48px;flex:none}
+h1{font-size:1.9rem;line-height:1.2;margin:0}
+h2{font-size:1.2rem;margin:2.2em 0 .5em;padding-top:1em;border-top:1px solid var(--line)}
+p,li{max-width:68ch} ul{padding-left:1.2em} li{margin:.4em 0}
+em{color:var(--muted)} strong{color:var(--fg)}
+.pending{background:#E9B44C33;padding:1px 6px;border-radius:4px}
+footer{margin-top:48px;color:var(--muted);font-size:.85rem}
+</style></head><body><main>
+<header><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="23" fill="#1E3A6B"/><polyline points="20,48 50,23 80,48" fill="none" stroke="#F6F5F1" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 44 V74 Q30 78 34 78 H66 Q70 78 70 74 V44" fill="none" stroke="#F6F5F1" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="59" r="12.5" fill="#E9B44C"/><text x="50" y="64.4" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="16" fill="#1E3A6B">₹</text></svg>
+<h1>SpendNest Privacy Policy</h1></header>
+<p><em>Last updated: 15 December 2026</em></p>
+<p>SpendNest helps you track your spending and investments from the transaction SMS your bank, card issuer and UPI apps send you. This policy explains what the app reads, what it stores and who can see it.</p>
+<h2>1. SMS access (READ_SMS, RECEIVE_SMS)</h2>
+<ul>
+<li>Tracking transactions from SMS is the app's core feature. The app asks for SMS permission only after showing you an explanation screen, and you can refuse and add expenses by hand instead.</li>
+<li>The app looks only at messages from bank and payment sender IDs (for example "HDFCBK") that describe a payment, a refund or a card bill payment. Personal messages from phone numbers, OTPs and promotions are skipped.</li>
+<li><strong>SMS text is processed only on your phone and is never uploaded, sold or shared.</strong></li>
+<li>From each transaction SMS the app keeps, on your phone only: amount, date, merchant name, payment type (UPI, card or account), the last 4 digits of the card or account, and a short preview so you can review unclear payments. These details are deleted from the phone after about two months.</li>
+</ul>
+<h2>2. What is stored in the cloud</h2>
+<p>Your account syncs these to Google Firebase (Firestore, Mumbai region):</p>
+<ul>
+<li>Your name and email (for sign-in and family invites).</li>
+<li><strong>Monthly totals only.</strong> For example: "December 2026, Amazon, Card ••5018, ₹600, 3 payments". These records contain no SMS text and no individual transactions.</li>
+<li>Your budgets and your choices about vendors (for example "Zerodha counts as an investment").</li>
+</ul>
+<p>Monthly totals older than 12 months are deleted automatically.</p>
+<h2>3. Who can see your data</h2>
+<ul>
+<li><strong>You.</strong></li>
+<li><strong>Members of a family group you choose to join.</strong> They can see the family's monthly totals per vendor and payment source, including which member made them. You join only by accepting an invite.</li>
+<li>No one else. We do not sell data, show ads or share data with third parties. Google Firebase stores the data for us as a service provider.</li>
+</ul>
+<h2 id="delete">4. Your choices</h2>
+<ul>
+<li>Turn SMS access off at any time in Android Settings → Apps → SpendNest → Permissions.</li>
+<li>Leave a family group at any time (Family tab → Leave family).</li>
+<li><strong>Delete all your data</strong> from the Family tab → Delete all my data. This deletes your cloud records and your account, and clears the data on your phone.</li>
+</ul>
+<h2>5. Payments</h2>
+<p>Credit cards, budget alerts and the family view are free for the first 6 months, then need a Google Play subscription. Payments are handled entirely by Google Play; we never see your card or UPI details. The app receives only whether your subscription is active, and links it to your account with a one-way scrambled (hashed) ID. A small list of people who get the plan free for life is kept in our database with their account ID and email.</p>
+<h2>5a. Security</h2>
+<p>Data in transit is encrypted (HTTPS). Firestore security rules allow each person to read only their own records and those of family groups they belong to.</p>
+<h2 id="contact">6. Contact</h2>
+<p>Questions or deletion requests: <strong><span class="pending">contact email coming soon</span></strong></p>
+<footer>SpendNest · Android app by Kahiniscope Digital Infra</footer>
+</main></body></html>
